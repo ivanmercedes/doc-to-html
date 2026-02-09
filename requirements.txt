@@ -1,0 +1,5 @@
+mammoth
+fastapi
+uvicorn
+python-multipart
+ttkbootstrap
